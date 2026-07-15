@@ -8,6 +8,7 @@ class AIEngine:
             "https://generativelanguage.googleapis.com/"
             "v1beta/models/gemini-2.5-flash:generateContent"
         )
+        
 
     def review_code(self, code, static_analysis):
         if not self.api_key:
@@ -59,4 +60,4 @@ Give short, practical suggestions.
             return data["candidates"][0]["content"]["parts"][0]["text"]
 
         except Exception as error:
-            return f"AI review failed: {str(error)}"  
+            return f"AI review failed: {str(error)}"
