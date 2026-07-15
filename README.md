@@ -1,9 +1,9 @@
-# 🔍 Smart PR Reviewer
+# Intelligent-AI-PR-Reviewer🔍 
 An AI-assisted Git pull request and code review system built using Python and Streamlit.
 
 ## 📌 Project Overview
 
-Smart PR Reviewer is a developer-focused code analysis tool designed to analyze a local Git repository and identify potential code and database query issues.
+Intelligent-AI-PR-Reviewer is a developer-focused code analysis tool designed to analyze a local Git repository and identify potential code and database query issues.
 
 The application performs static code analysis, SQL query validation, risk assessment, and automated report generation through a simple Streamlit interface.
 
@@ -42,7 +42,7 @@ Token-efficient design: local static/heuristic checks run before any AI call, mi
 ## 📂 Project Structure
 
 ```
-smart-pr-reviewer/
+Intelligent-AI-PR-Reviewer/
 │
 ├── app.py
 ├── config.py
