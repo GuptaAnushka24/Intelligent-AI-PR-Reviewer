@@ -70,14 +70,14 @@ smart-pr-reviewer/
 Clone the repository:
 
 ```
-git clone https://github.com/Eyemnikitabhardwaj/smart-pr-reviewer.git
+git clone https://github.com/GuptaAnushka24/Intelligent-AI-PR-Reviewer.git
 
 ```
 
 Move into the project directory:
 
 ```
-cd smart-pr-reviewer
+cd Intelligent-AI-PR-Reviewer
 ```
 
 Install required dependencies:
@@ -163,9 +163,7 @@ The report contains code analysis and risk assessment results.
 
 ## 👩‍💻 Developer
 
-**Nikita Bhardwaj**
-
-GitHub: Eyemnikitabhardwaj
+**Anushka**
 
 ## 📌 Project Status
 
